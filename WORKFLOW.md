@@ -736,6 +736,13 @@ changes" (new listings, photo gallery changes, listing changes).
    supplier changes sheet: **Confirmed** (has front view) or
    **Needs front view**. Never re-audit a product already marked
    Confirmed.
+5. **Fix back-view display photos.** If a product's display
+   photo shows the back of the garment and a front view exists
+   in the same product's photo set, make the front view the
+   display photo (first position) for that product, and record
+   the change in the supplier changes sheet. If no front view
+   exists in the set, mark the product **Needs front view**
+   instead.
 
 
 ### Connector quota fallback — Original Drive first (2026-11-21)
