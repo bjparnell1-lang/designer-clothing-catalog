@@ -700,11 +700,43 @@ the DHGate workflow above.
   warehouse per product; the public shipping time follows the
   warehouse rule already in this workflow (China warehouse =
   15 to 20 days; the warehouse itself is never shown publicly).
-- **Status (2026-11-21):** the full pandavault catalog (1,874
-  products) is extracted into the PandaVault sheet. Photo filing
-  into Drive is in progress: Celine first, winter before summer
-  (coats, hoodies, sweaters, then the rest), then the remaining
-  brands in the same order until the whole catalog is filed.
+- **Status (2026-11-21, updated 2026-12-04):** the full pandavault
+  catalog (1,874 products / 21,499 photos) is extracted into the
+  PandaVault sheet and filed in Drive (completed 2026-11-21).
+  Ongoing supplier changes since then are tracked in the Google
+  Sheet "Designer Depot - PandaVault supplier changes" and handled
+  under the maintenance rules below.
+### PandaVault storefront & Drive maintenance rules (2026-12-04)
+
+These rules govern all ongoing maintenance of pandavault products
+on the storefront and in Drive. Supplier changes are tracked row
+by row in the Google Sheet "Designer Depot - PandaVault supplier
+changes" (new listings, photo gallery changes, listing changes).
+
+1. **Adding new supplier photos — same product only.** When
+   PandaVault adds new photos to an existing product, add those
+   photos to the storefront product only if they belong to the
+   exact same product, style, and design. Verify by the product
+   ID / assigned identifier (SKU) before copying. Never add a
+   photo of a different product to a product.
+2. **Do not remove existing storefront photos.** If a PandaVault
+   listing drops in photo count (for example 12 photos down to
+   9), keep the existing photos on the storefront as long as it
+   is the same product. Never delete a photo just because the
+   supplier removed it.
+3. **No Google Drive image commenting.** Do not add comments to
+   individual images or folders in Google Drive to log additions
+   or removals. (This replaces the earlier practice of commenting
+   copied photos as current.)
+4. **Single-pass front-view audit, with tracking.** Whenever you
+   work on a product — adding photos or aligning supplier data —
+   run the front-view audit in the same pass: check whether the
+   product's display photo shows the front view. Record the
+   result in the dedicated "Front view" tracking column of the
+   supplier changes sheet: **Confirmed** (has front view) or
+   **Needs front view**. Never re-audit a product already marked
+   Confirmed.
+
 
 ### Connector quota fallback — Original Drive first (2026-11-21)
 
