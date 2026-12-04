@@ -744,6 +744,36 @@ changes" (new listings, photo gallery changes, listing changes).
    exists in the set, mark the product **Needs front view**
    instead.
 
+**Handoff status (2026-12-04).** Completed this pass, per the
+rules above:
+
+- **Photo sync:** 93 products processed. 61 new supplier
+  listings had their full photo sets copied to Drive (883
+  photos); 32 gallery-change products were verified against
+  Drive (23 photos copied — the rest were already present
+  despite stale sheet statuses). Per-product results are in
+  the supplier changes sheet (Site status + Drive notes).
+- **Front-view audit:** run in the same pass. All 93 products
+  are **Confirmed** in the sheet's "Front view" column. The
+  14 products previously flagged "Front view unavailable or
+  unclear" are marked **Needs front view**. The front-view
+  audit for the remaining catalog was NOT run — pending the
+  owner's direction.
+- **Display fixes:** 2 products had back-view display photos
+  with a front view in the set; the front view now holds the
+  display position in Drive. Recorded in the sheet's Drive
+  notes.
+- **Duplicate sets:** 6 Drive folders contain byte-identical
+  duplicate photo sets under `__fh-` file names alongside
+  the `-current-` set (flagged in the sheet's Drive notes).
+  Not removed — awaiting the owner's decision. Do not
+  re-upload these products' photos.
+- **File naming** for copied photos: new listings use
+  `<SKU>-current-<NNN>`; gallery additions continue the
+  existing sequence, with added photos as `-current-`.
+- **Do not redo:** before working any product, check the
+  sheet's Front view column and Drive notes. Products marked
+  Confirmed with photos copied are done.
 
 ### Connector quota fallback — Original Drive first (2026-11-21)
 
