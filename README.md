@@ -6,7 +6,7 @@ This repository is the **product sourcing, image research, catalog, and handoff 
 
 1. Read [OPERATIONS.md](OPERATIONS.md) for the current end-to-end workflow and the Google Drive/Sheets map.
 2. Read [WORKFLOW.md](WORKFLOW.md) only for older supplier-specific details and history. Its dated handoff counts and examples are not current status; verify live records before acting.
-3. Read [PHOTO-PICKER.md](PHOTO-PICKER.md) when using the separate Vercel photo-review app.
+3. Treat [PHOTO-PICKER.md](PHOTO-PICKER.md) as an older implementation/handoff note. Verify its URLs, access behavior, and sync status against the current Vercel project before relying on it.
 4. Treat `catalog.json` and `catalog.csv` as historical/reference exports unless the current storefront repository proves a live import. Do not assume they publish products.
 
 ## Current platform and repositories
@@ -14,7 +14,7 @@ This repository is the **product sourcing, image research, catalog, and handoff 
 - Storefront: [designerdepotusa.com](https://designerdepotusa.com), deployed on Vercel.
 - Storefront code: [designer-depot-storefront](https://github.com/bjparnell1-lang/designer-depot-storefront). This is where customer-facing product data and website changes are implemented and deployed.
 - Operations handoff: this repository, [designer-clothing-catalog](https://github.com/bjparnell1-lang/designer-clothing-catalog). This is where agents learn the sourcing, photo matching, Drive, Sheets, and publication process.
-- Photo review: the separate Designer Depot photo picker described in [PHOTO-PICKER.md](PHOTO-PICKER.md). It helps review/choose photos; it is not the storefront and its selections do not automatically publish products.
+- Photo review: a separate Vercel picker exists, but its old handoff document was not revalidated during this update. Do not assume picker selections, Drive sync, or picker URLs reflect the current production storefront. Verify the current implementation before use.
 
 ## Google Workspace
 
