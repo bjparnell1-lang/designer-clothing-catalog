@@ -170,11 +170,7 @@ them from the pics.
     store the US block is 13–36, so the grid starts at 13/69. See the
     size-click rule below — 13–36 is this store only.
 
-If the numbering is ambiguous (e.g. the color name and the position
-disagree), pick the position, file it, and **flag the discrepancy to
-Robert in your reply** so he can correct you. When he confirms, record
-the reason (like the 2-place lag above) in the tracker notes, the
-catalog notes, and this file, so it sticks.
+If the picture-to-option match or numbering is ambiguous, do not guess or file it as verified. Keep the seller's color label exactly as shown, derive the option number from the original carousel sequence, and record the garment's visible color separately. If a confirmed store-specific numbering quirk explains a discrepancy, apply only that documented rule; otherwise flag the item for Robert. Record confirmed new store quirks in the tracker notes and this file.
 
 ### Verify the product on DHGate before you search for the photo
 
@@ -206,22 +202,16 @@ options in the same order. Confusing them is the easiest way to file
 the wrong color or the wrong warehouse. Learn the principle once and
 apply it to every store.
 
-**The principle: the picture order is the numbering, always.**
+**Canonical numbering comes from the original listing picture sequence.**
 
-- Before you click a size, you can swipe through the listing's
-  pictures in order: 1 of N, 2 of N, all the way to N of N. That
-  picture order IS the numbering. It never changes, whatever the size
-  view does.
-- When you click a size, a GRID of pictures appears — and the grid is
-  REORDERED: the US-stock options come first. The grid order is NOT
-  the numbering. Never read a number off a grid position.
+- Before clicking a size, swipe the product's option pictures in order. A picture marked 1/N is option 1/N, 2/N is option 2/N, continuing through N/N. Preserve that original number; it does not change.
+- After clicking a size, DHGate may prioritize USA-stock options at the beginning of the grid (look for the green USA tag). This moves pictures visually but does NOT renumber them. Match each grid picture to the original carousel picture and retain its original N/N. After the USA-priority block, the remaining options keep their original numbers; do not restart counting and do not use grid positions as numbers.
+- Verify the current listing rather than assuming the same USA block/range for every store. A documented store-specific range applies only to that store.
 
 **One click gives you two answers: the color identifier and the
 warehouse.**
 
-- **Color identifier:** the color that shows for an option after you
-  click a size IS the color identifier. That is the only way to find
-  it when Robert did not give it (Step 1 above).
+- **DHGate source-color label:** record the exact text DHGate shows for the selected option, including spelling and capitalization. If it appears only after selecting a size/option, read it there. The label can be inaccurate about the garment's actual color (for example, seller says “Brown” while the pictured item is pink). Keep that seller label verbatim for ordering, and record the visible/public garment color separately from the photo. Never replace one with the other.
 - **Warehouse:** in the size view, a small green tag on an option
   photo means USA shipping. Check EVERY option — a listing can be
   all USA, all China, or mixed; never assume from one option.
@@ -251,11 +241,8 @@ information from the size view.**
 2. Click a size. The grid appears.
 3. Scan the grid for green tags to spot the US-stock block. It is
    usually first — but not guaranteed (see the flag rule below).
-4. Find YOUR coat's picture in the grid by matching the picture,
-   not the position. A coat that is not US stock sits right after
-   the US block.
-5. Once the picture matches, read the color identifier and the
-   warehouse (green tag or not) from that option. Record both.
+4. Find the exact option image by matching it to the original carousel picture, not by its current grid position. USA-stock pictures may appear first; non-USA options may follow them.
+5. Record the original carousel number, exact DHGate source-color text, and warehouse for that matched option. Separately record the garment's visible color.
 
 **Worked example — top_source, Moose Knuckles, outerwear, 69
 options.** The picture view runs 1 of 69 to 69 of 69. 1/69 is the
