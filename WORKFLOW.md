@@ -205,8 +205,8 @@ apply it to every store.
 **Canonical numbering comes from the original listing picture sequence.**
 
 - Before clicking a size, swipe the product's option pictures in order. A picture marked 1/N is option 1/N, 2/N is option 2/N, continuing through N/N. Preserve that original number; it does not change.
-- After clicking a size, DHGate may prioritize USA-stock options at the beginning of the grid (look for the green USA tag). This moves pictures visually but does NOT renumber them. Match each grid picture to the original carousel picture and retain its original N/N. After the USA-priority block, the remaining options keep their original numbers; do not restart counting and do not use grid positions as numbers.
-- Verify the current listing rather than assuming the same USA block/range for every store. A documented store-specific range applies only to that store.
+- After clicking a size, DHGate may prioritize USA-stock options at the beginning of the grid (look for the green USA tag). This is a display reorder only. Match each grid picture to its original carousel image and retain its original N/N. For example, the documented `top_source` listing shows USA options 13–36 first, then non-USA options 1–12, then 37–69. The non-USA sequence resumes at 1; the numbers are not restarted or reassigned by grid position.
+- Verify each listing: USA ranges vary by store. The 13–36 example applies only to `top_source`.
 
 **One click gives you two answers: the color identifier and the
 warehouse.**
