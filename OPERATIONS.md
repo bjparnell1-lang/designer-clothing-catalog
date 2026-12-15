@@ -24,15 +24,23 @@ An agent should be able to start from a DHGate link, screenshot, or partial deta
 
 ## Storefront category and collection-filter policy (2026-12-15)
 
-This is a standing UI requirement for future catalog and storefront changes, not confirmation that the change is live.
+Standing navigation requirements approved by the owner; documentation is not proof of live implementation.
 
-- Consolidate all outerwear into one top-level **Outerwear** navigation category, including men's and women's outerwear.
-- On the Outerwear collection page, provide a subtype dropdown with **All Outerwear** selected by default. It must display every outerwear item when selected.
-- Include actual populated subcategories, such as Jackets, Down Jackets, Coats, Vests, Women's Jackets, Women's Down Jackets, Women's Coats and Women's Vests. Discover other existing outerwear types rather than limiting the list to these examples.
-- Classify by the actual garment: inspect photos, title and description, then cross-check existing metadata. Preserve gender-specific distinctions. Flag ambiguous classifications for review rather than guessing.
-- Filter within the collection page; preserve existing brand filters and responsive grid behavior. Avoid duplicate products. Preserve existing subcategory URLs where possible by routing them to the matching filter.
-- Apply the parent-category/subcategory-dropdown pattern consistently to future category consolidation when requested by the owner. Do not automatically merge unrelated categories.
-- Verify the actual category inventory, dropdown options, default view, filter combinations and mobile/desktop behavior before marking implementation complete.
+| Main category | Example specific filters |
+|---|---|
+| Outerwear | Bomber Jackets, Denim Jackets, Leather Jackets, Windbreakers, Down Jackets, Padded Coats, Trench Coats, Down Vests, Women's Jackets, Women's Down Jackets, Women's Down Vests, Women's Coats |
+| Hoodies & Sweatshirts | Pullover Hoodies, Zip-Up Hoodies, Sweatshirts |
+| Tops | Long-Sleeve Tops, Casual Shirts, Dress Shirts, T-Shirts, Polos, Women's Tops |
+| Sweaters & Knitwear | Cardigans, Crewneck Sweaters, Turtlenecks, Women's Knitwear |
+| Bottoms | Jeans, Cargo Pants, Sweatpants, Trousers, Shorts, Leggings, Skirts |
+| Dresses | Specific dress types where supported |
+| Accessories | Scarves and other verified accessory types |
+
+- Use one flat subtype dropdown on each collection page, defaulting to All [main category]. Do not require nested dropdowns. Remove redundant broad filters such as Coats & Jackets under Outerwear; retain specific garment types.
+- Include men's and women's outerwear in Outerwear. Preserve gender distinctions in classification. Show only populated, verified subtype options. Examples are not evidence that those products exist.
+- Classify using photos, title, description and existing metadata. Flag ambiguity rather than guessing. Preserve unrelated categories not covered by this consolidation.
+- Preserve existing backend records, original source categories, stable IDs, variant identifiers, order form payload and owner email fields. Navigation classifications are additive presentation metadata only; do not rewrite source mappings or duplicate products.
+- Preserve brand filters, responsive layout and existing links where possible. Verify default and specific filters, combined filters, and unchanged order payload before declaring implementation complete.
 
 ## Google Sheets and Drive map
 
