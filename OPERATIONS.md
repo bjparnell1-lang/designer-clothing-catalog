@@ -22,6 +22,18 @@ An agent should be able to start from a DHGate link, screenshot, or partial deta
 | Designer Depot photo picker | Review/selection UI for Drive photos | Separate Vercel app. Its choices are not proof that a product is published. See `PHOTO-PICKER.md`. |
 | Google Drive and named Sheets | Private operational source of truth | Use the BJ Original account and the live files in My Drive > `designer clothing`; never copy private file IDs or secrets into this public repo. |
 
+## Storefront category and collection-filter policy (2026-12-15)
+
+This is a standing UI requirement for future catalog and storefront changes, not confirmation that the change is live.
+
+- Consolidate all outerwear into one top-level **Outerwear** navigation category, including men's and women's outerwear.
+- On the Outerwear collection page, provide a subtype dropdown with **All Outerwear** selected by default. It must display every outerwear item when selected.
+- Include actual populated subcategories, such as Jackets, Down Jackets, Coats, Vests, Women's Jackets, Women's Down Jackets, Women's Coats and Women's Vests. Discover other existing outerwear types rather than limiting the list to these examples.
+- Classify by the actual garment: inspect photos, title and description, then cross-check existing metadata. Preserve gender-specific distinctions. Flag ambiguous classifications for review rather than guessing.
+- Filter within the collection page; preserve existing brand filters and responsive grid behavior. Avoid duplicate products. Preserve existing subcategory URLs where possible by routing them to the matching filter.
+- Apply the parent-category/subcategory-dropdown pattern consistently to future category consolidation when requested by the owner. Do not automatically merge unrelated categories.
+- Verify the actual category inventory, dropdown options, default view, filter combinations and mobile/desktop behavior before marking implementation complete.
+
 ## Google Sheets and Drive map
 
 Find each file by exact title in the BJ Original Google account. These files currently exist; this guide records their observed purpose and tabs. Live metadata/headers win if a sheet changes.
