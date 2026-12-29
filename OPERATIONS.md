@@ -67,7 +67,7 @@ Find each file by exact title in the BJ Original Google account. These files cur
 - PandaVault product photos are organized under **category > brand > pandavault > SKU**. The PandaVault data sheet's Drive folder link is the locator for a product's final photo folder.
 - **PandaVault - New Products** currently exists as a separate intake/staging folder. Check its current contents and status before treating a product as filed or published.
 - There may be category folders and supplier-specific subfolders with similar names. Follow the actual Drive parent path and SKU/item number; do not choose a folder by name alone.
-- Keep supplier screenshot/reference images clearly marked and excluded from public galleries. Never publish images showing DHGate UI, supplier option numbers, badges, or altered/obscured branding.
+- Keep supplier screenshot/reference images clearly marked and excluded from public galleries. Never publish images showing DHGate UI, supplier option numbers, or badges.
 
 ## Product intake: DHGate
 
@@ -85,7 +85,7 @@ Robert may provide a listing URL, screenshots, option numbers, colors, store det
 
 ### Match the authentic product photo
 
-DHGate listing images may be blurred, cropped, altered, or have letters/logos obscured. They are **search clues only** and must not become the public product photo.
+DHGate listing images are often low-quality, cropped, or incomplete. They are **search clues only** and must not become the public product photo. Customers see photos of the authentic product.
 
 1. Search Drive and the Cross-Reference first for an already verified match. Reuse a matching product record/photo set only when product construction, pattern, brand details, and selected color all agree; record the new DHGate source separately.
 2. Use a clean crop of the selected DHGate option as the reverse-image-search input. Do not include app chrome or unrelated products. Do not modify the evidence copy.
@@ -138,21 +138,9 @@ When a customer submits an order request, the private owner email/order record m
 - customer-selected color, size, and requested quantity;
 - supplier platform and store;
 - exact supplier buying link;
-- supplier color/option label and numbering, preserving punctuation/leading zeroes;
-- supplier SKU/item number, if available;
-- supplier cost and warehouse, if available;
-- Drive product folder and the selected photo/cover link for fast identification.
+- supplier color/option label and numbering, preserving punctuation and leading zeroes;
+- supplier SKU/item number when available;
+- warehouse/shipping notes when available;
+- supplier cost when available.
 
-Missing source details must be visibly marked “not verified” in the owner record. Never make a customer pay or imply stock is reserved merely because a source record exists. Keep customer's name/address/phone and private ordering details out of GitHub, public product data, and Drive comments.
-
-## Quality checks before calling an item complete
-
-- [ ] The source listing opens or the blocking reason and evidence are recorded.
-- [ ] Store, source item/option number, and chosen source color are verified.
-- [ ] The real item and color match visually; the source image is not merely similar.
-- [ ] Photo-reference URL, Drive folder URL, and direct Drive file URLs are distinct and correct.
-- [ ] The front is the first storefront photo for a garment (sneakers exempt), or the unresolved angle is clearly flagged.
-- [ ] Original files are preserved; no non-duplicate photo was deleted; no new Drive comments were added.
-- [ ] Sheet data links to the exact product/photo and carries verified publication status.
-- [ ] Live Vercel product page and owner-facing order details resolve to the exact source option.
-- [ ] “Complete” is recorded only after each destination is read back and verified.
+This mapping stays private. Customer-facing product copy never includes supplier-only fields.
